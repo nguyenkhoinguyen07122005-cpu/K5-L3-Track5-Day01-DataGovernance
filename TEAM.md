@@ -22,5 +22,5 @@ Vai trò theo [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md), khớp
 
 ### PhiHoangNam-2A202603435
 
-- **Phần tôi đã đóng góp:** [Nam tự điền]
-- **Điều tôi học được:** [Nam tự điền]
+- **Phần tôi đã đóng góp:** Giữ vai Steward dữ liệu của nhóm: rà lại các ngưỡng trong 3 thẻ kiểm soát (sai lệch ±10% so với telemetry, tỉ số 4,2–4,7 cho dấu vết lbf·s, số dư vượt 3σ ở 2 lần AMD liên tiếp, cận điểm 226 ± 25 km) để mỗi ngưỡng đều kiểm tra được bằng máy; soát phần "Thế nào là đúng?" trong `ban-do-vai-tro.md` (lệch sổ cái ±2%, đủ trường ≥ 99,5%); đối chiếu các trang trích từ báo cáo MIB (tr.13–14, 18, 19, 21–23) với bản gốc.
+- **Điều tôi học được:** Một quy tắc chỉ có tác dụng khi có người được giao quyền buộc thực hiện nó. Đặc tả SIS đã yêu cầu N·s và quy trình ISA đã có sẵn, nhưng không ai chịu trách nhiệm kích hoạt, nên sai lệch thấy từ 4/1999 vẫn không thành quyết định. Vì vậy với mỗi ngưỡng, nhóm phải ghi kèm người ký. 
