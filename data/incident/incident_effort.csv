@@ -1,0 +1,11 @@
+person_role,team,work_date,hours,activity,source
+PTKD-01,Phân tích kinh doanh,2026-03-16,6,Đối soát dashboard với GL,log Jira T-1063
+PTKD-01,Phân tích kinh doanh,2026-03-17,8,"Khoanh vùng W03, so sánh theo ngày",log Jira T-1064
+DE-LEAD,Data Engineering,2026-03-17,5,"Đọc log ETL, tìm schema drift",log Jira T-1064
+DE-01,Data Engineering,2026-03-18,8,"Sửa ETL quy đổi đơn vị, thêm kiểm tra phân phối giá trị",log Jira T-1070
+DE-01,Data Engineering,2026-03-19,6,"Nạp lại dữ liệu từ 24/02, đối soát lại",log Jira T-1070
+DE-ONCALL-01,Data Engineering,2026-03-18,2,Họp rà soát việc đóng T-1041,log Jira T-1064
+PAY-PM,Đội Thanh toán (PayGW),2026-03-18,3,Xác nhận đặc tả file v4.2,tự khai
+FPA-01,Tài chính (FP&A),,,"Đối soát, giải trình HĐQT 16–27/03",tự khai: khoảng 30% thời gian trong 2 tuần
+FPA-LEAD,Tài chính (FP&A),,,Soát lại báo cáo HĐQT,tự khai: khoảng 10% thời gian trong 2 tuần
+WALLET-HEAD,Kênh Ví (Khối Vận hành),,,Làm việc lại với W03 và agency,không khai

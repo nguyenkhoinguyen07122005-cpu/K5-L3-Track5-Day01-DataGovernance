@@ -1,0 +1,11 @@
+asset_id,asset_name,asset_type,system,who_creates_or_changes,who_operates,who_uses,owner_de_xuat,steward_de_xuat,custodian_de_xuat,ly_do,thuat_ngu_luat_du_lieu
+A01,File đối soát PayGW hằng ngày (paygw_settle_*.csv),File,Cổng thanh toán PayGW (Đội Thanh toán),Tạo bởi PayGW; Đội Thanh toán đổi định dạng,Đội Thanh toán vận hành PayGW,Data Engineering nạp vào kho,,,,,
+A02,raw.revenue_txn,Bảng,Kho dữ liệu,Nạp từ A01 và APP_CORE,Data Engineering,"Phân tích kinh doanh, nhóm Định giá",,,,,
+A03,ref.partners (danh mục đối tác ví),Bảng danh mục,Kho dữ liệu,Kênh Ví cập nhật khi ký/hết hợp đồng,Data Engineering,"Phân tích kinh doanh, Marketing",,,,,
+A04,ref.cities (danh mục thành phố),Bảng danh mục,Kho dữ liệu,Khối Vận hành,Data Engineering,Mọi bên,,,,,
+A05,ref.services (danh mục loại dịch vụ),Bảng danh mục,Kho dữ liệu,Đội ứng dụng,Data Engineering,Mọi bên,,,,,
+A06,Job etl_revenue_daily và mart.fct_revenue_daily,Pipeline + bảng,Kho dữ liệu,Data Engineering viết logic tổng hợp,Data Engineering,BI,,,,,
+A07,Định nghĩa chỉ số “doanh thu theo kênh”,Định nghĩa nghiệp vụ,Chưa có nơi lưu chính thức,"Chưa rõ: Phân tích kinh doanh, Tài chính và Kênh Ví mỗi bên hiểu một kiểu",Không ai,Ban điều hành,,,,,
+A08,Dashboard Doanh thu theo kênh,Báo cáo BI,Công cụ BI,Nhóm Phân tích kinh doanh (Khối Tài chính) dựng,Phân tích kinh doanh,"Ban điều hành, Kênh Ví",,,,,
+A09,Sổ cái doanh thu (GL),Sổ kế toán,Hệ thống kế toán,Kế toán ghi sổ,IT ứng dụng kế toán,"Tài chính, kiểm toán",,,,,
+A10,Kế hoạch ngân sách marketing Q2,Tài liệu kế hoạch,Bảng tính Tài chính,CFO phê duyệt,FP&A,"Marketing, Kênh Ví",,,,,

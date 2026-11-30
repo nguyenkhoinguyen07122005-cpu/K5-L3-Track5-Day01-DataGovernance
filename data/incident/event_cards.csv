@@ -1,0 +1,13 @@
+card_id,type,text
+E01,email,"Nhóm Phân tích kinh doanh gửi báo cáo tuần: doanh thu Ví giảm khoảng 18%, có thể do W05."
+E02,log,Triển khai PayGW v4.2 cho W03.
+E03,ticket,FP&A mở T-1063: lệch doanh thu tháng 2 giữa dashboard và GL.
+E04,ticket,Kênh Ví mở T-1057: số chuyến W03 không giảm; không ai nhận ticket.
+E05,ticket,"DE on-call đóng T-1041: Won't fix, auto-cast OK."
+E06,email,CFO khôi phục ngân sách; chiến dịch W03 dời sang Q3.
+E07,email,"Đội Thanh toán gửi release note PayGW v4.2 cho it-ops: amount chuyển sang nghìn đồng, thí điểm W03 từ 24/02."
+E08,email,"Marketing hủy chiến dịch với W03, phí hủy 180 triệu đồng."
+E09,email,Kênh Ví báo W05 hết hợp đồng 28/02.
+E10,email,"DE Lead xác định nguyên nhân: đơn vị nghìn đồng, cảnh báo bị đóng."
+E11,log,"ingest_paygw_settle WARN: amount int64 -> decimal(18,3), auto-cast, load continued."
+E12,email,"CFO cắt 3,2 tỷ đồng ngân sách marketing Ví Q2, dừng chiến dịch với W03."

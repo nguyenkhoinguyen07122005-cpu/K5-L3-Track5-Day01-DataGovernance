@@ -1,0 +1,83 @@
+{
+  "dataset": "CaseCo (giả lập) · vụ doanh thu kênh Ví giảm 18%",
+  "files": [
+    {
+      "path": "assets/data_assets.csv",
+      "rows": 10,
+      "bytes": 1879,
+      "sha256": "964946b5b88cf5dc7e8333e2cbbe214959d01993b47042c4397626d74f399e28"
+    },
+    {
+      "path": "incident/emails.csv",
+      "rows": 11,
+      "bytes": 3072,
+      "sha256": "27d3905e7114e772be6dca69574aebfb080f089c7afdae526f6507bf26c84523"
+    },
+    {
+      "path": "incident/etl_job_log.csv",
+      "rows": 281,
+      "bytes": 45463,
+      "sha256": "b606569ddc6c6d6dca6ad7039e7956adf879c294164d94ccbf627aa18acbb059"
+    },
+    {
+      "path": "incident/event_cards.csv",
+      "rows": 12,
+      "bytes": 1077,
+      "sha256": "769503c80eaa1c92061bd38afef58ab97d4118f83db6efbeddddfa77a2228a6c"
+    },
+    {
+      "path": "incident/incident_effort.csv",
+      "rows": 10,
+      "bytes": 1097,
+      "sha256": "5fae1617b9e5cb5d2ba633f338c883469b9729957ed25d3813ed8a1647d6fe8f"
+    },
+    {
+      "path": "incident/tickets.csv",
+      "rows": 5,
+      "bytes": 1857,
+      "sha256": "4df17515182e0a52840346ddced653c9a4af9c4d61794fd426307fad938fdc6c"
+    },
+    {
+      "path": "params/cost_parameters.csv",
+      "rows": 9,
+      "bytes": 1522,
+      "sha256": "9780a6d62a64fbb7133c2c58d978b5e2458e1784a189be221301e493e2709263"
+    },
+    {
+      "path": "warehouse/fct_revenue_daily.csv",
+      "rows": 521,
+      "bytes": 25319,
+      "sha256": "cd1bf9013d38b767edec5d6ec4fb872cd202c16dc91be05c206fbc4eac87c550"
+    },
+    {
+      "path": "warehouse/gl_revenue_monthly.csv",
+      "rows": 6,
+      "bytes": 405,
+      "sha256": "be8a90c178e294e4f0949eecaa1c304b0c901f3454945bd39d1eff3f2cba34ac"
+    },
+    {
+      "path": "warehouse/ref_cities.csv",
+      "rows": 5,
+      "bytes": 163,
+      "sha256": "a8a4e72e3eb54603f40dd1d6999aeae122ca5ed5edc8d286a121c231d549ee5d"
+    },
+    {
+      "path": "warehouse/ref_partners.csv",
+      "rows": 5,
+      "bytes": 305,
+      "sha256": "29b95997dfc4cd44f0742ce0710e70e6b13ed6013ae8d16caefe3f779a92178c"
+    },
+    {
+      "path": "warehouse/ref_services.csv",
+      "rows": 3,
+      "bytes": 138,
+      "sha256": "4a2b7edb034748b63415dfd3ed908be3ac46409242e7a312417db13a360b587c"
+    },
+    {
+      "path": "warehouse/revenue_txn.csv",
+      "rows": 40440,
+      "bytes": 6345647,
+      "sha256": "80236665a5a327a86ba99a1ca53cdf4ee9d440d5a3357d869f21528ee830aa13"
+    }
+  ]
+}

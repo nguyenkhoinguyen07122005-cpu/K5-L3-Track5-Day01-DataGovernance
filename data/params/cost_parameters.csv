@@ -1,0 +1,10 @@
+param,value,unit,kind,source
+luong_DA_1_2nam,23800000,VND/tháng,có nguồn,"ITviec, Vietnam IT Salary & Recruitment Market Report 2025–2026, trung vị Data Analyst/Data Scientist/BI Analyst 1–2 năm kinh nghiệm; trang không ghi gross hay net; 1.839 người trả lời; khảo sát 27/5–31/7 và 21/10–11/11/2025. itviec.com/report/vietnam-it-salary-and-recruitment-market"
+luong_DA_5_8nam,42500000,VND/tháng,có nguồn,"ITviec 2025–2026, trung vị Data Analyst/Data Scientist/BI Analyst 5–8 năm (cùng báo cáo trên)"
+luong_DE_3_4nam,56900000,VND/tháng,có nguồn,"ITviec 2025–2026, trung vị Data Engineer 3–4 năm (cùng báo cáo trên)"
+luong_DA_TopDev,1230,USD/tháng (gross),có nguồn,"TopDev, Vietnam IT Market Report 2024–2025, Data Analyst: khoảng 1.130–1.860, trung bình 1.230 USD/tháng gross"
+gio_lam_moi_thang,176,giờ/tháng,giả định,22 ngày × 8 giờ; nhóm có thể đổi
+don_gia_quan_ly,,VND/giờ,giả định,Không có nguồn công khai đáng tin cho lương CFO/trưởng khối: nhóm tự đặt khoảng và ghi là giả định
+phi_huy_chien_dich,180000000,VND,có nguồn (hồ sơ sự cố),Email MKT-HEAD 06/03/2026
+ngan_sach_bi_cat,3200000000,VND,có nguồn (hồ sơ sự cố),"Email CFO 03/03/2026. Lưu ý: đây là ngân sách bị điều chuyển, không tự động là thiệt hại"
+doanh_thu_lo_uoc_tinh,350000000–600000000,VND,ước tính của Kênh Ví,"Email WALLET-HEAD 20/03/2026, chưa đối chiếu"

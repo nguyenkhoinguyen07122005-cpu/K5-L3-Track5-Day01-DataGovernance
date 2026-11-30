@@ -1,0 +1,12 @@
+sent_at,sender,to,cc,subject,body
+2026-02-20 17:45,PAY-PM,pay-ops@caseco.example,,[Release note] PayGW v4.2 – thí điểm với đối tác W03,"File đối soát v4.2 của cổng thanh toán (PayGW) thay đổi: trường amount chuyển sang đơn vị nghìn đồng, 3 chữ số thập phân, cho thống nhất với báo cáo quản trị. Cột currency giữ nguyên. Thí điểm với W03 từ ngày 24/02, sau đó mở rộng."
+2026-02-23 18:10,PAY-PM,pay-ops@caseco.example; wallet-ops@caseco.example,,Triển khai PayGW v4.2 cho W03 tối nay 22:00,Triển khai theo kế hoạch. Không ảnh hưởng trải nghiệm đặt xe.
+2026-02-27 09:30,WALLET-HEAD,wallet-team@caseco.example,CFO-OFFICE,Đối tác W05 kết thúc hợp đồng 28/02,W05 không gia hạn hợp đồng. W05 chiếm khoảng 8% số giao dịch Ví.
+2026-03-02 08:15,PTKD-01,management@caseco.example,,Báo cáo doanh thu tuần 23/02–01/03,Doanh thu kênh Ví giảm khoảng 18% so với tuần trước; có thể do W05 kết thúc hợp đồng. Các kênh khác ổn định. Số liệu lấy từ dashboard Doanh thu theo kênh.
+2026-03-03 15:20,CFO,management@caseco.example,WALLET-HEAD; MKT-HEAD,Quyết định điều chỉnh ngân sách marketing Q2,"Căn cứ báo cáo tuần, cắt 3,2 tỷ đồng ngân sách marketing kênh Ví Q2, chuyển sang kênh thẻ. Dừng chiến dịch đồng thương hiệu với W03 dự kiến chạy từ 16/03."
+2026-03-04 16:45,WALLET-HEAD,CFO,PTKD-01,Về số liệu doanh thu W03,Số chuyến W03 không giảm. Đề nghị kiểm tra dashboard trước khi dừng chiến dịch. Đã mở ticket T-1057.
+2026-03-06 10:00,MKT-HEAD,CFO,WALLET-HEAD,Đã hủy chiến dịch đồng thương hiệu với W03,Đã gửi thông báo hủy cho W03 và agency. Phí hủy theo hợp đồng agency: 180 triệu đồng.
+2026-03-16 10:10,FPA-01,CFO; PTKD-01,FPA-LEAD,Chênh lệch doanh thu tháng 2 giữa dashboard và GL,Đối soát khóa sổ tháng 2: doanh thu Ví trên dashboard thấp hơn GL khoảng 3%; các kênh khác cao hơn GL khoảng 1% như mọi tháng. Đã mở ticket T-1063.
+2026-03-17 19:30,DE-LEAD,CFO; PTKD-01; FPA-01; PAY-PM,,Nguyên nhân chênh lệch doanh thu Ví,File đối soát v4.2 của W03 ghi amount theo nghìn đồng từ 24/02 nhưng ETL coi là đồng. Cảnh báo schema drift ngày 25/02 đã bị đóng vì job vẫn chạy. Sẽ sửa ETL và nạp lại từ 24/02.
+2026-03-19 09:00,CFO,management@caseco.example,WALLET-HEAD; MKT-HEAD,Khôi phục ngân sách Ví Q2,"Khôi phục ngân sách Ví Q2. Chiến dịch với W03 đã hủy nên dời sang Q3. Kênh Ví ước doanh thu lỡ trong hai tuần chiến dịch, sẽ gửi khoảng ước tính."
+2026-03-20 14:00,WALLET-HEAD,CFO,FPA-01,Ước doanh thu lỡ do dời chiến dịch W03,"Ước tính của Kênh Ví dựa trên chiến dịch cùng kỳ năm trước: doanh thu cước lỡ trong hai tuần khoảng 350–600 triệu đồng. Đây là ước tính, chưa đối chiếu."

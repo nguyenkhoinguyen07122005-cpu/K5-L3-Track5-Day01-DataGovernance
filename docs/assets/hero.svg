@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Track 5 Ngày 1: Data Governance, ai quyết định?">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12335f"/><stop offset=".6" stop-color="#2e548a"/><stop offset="1" stop-color="#3f73b3"/></linearGradient><radialGradient id="glow" cx=".75" cy=".5" r=".5"><stop offset="0" stop-color="#9fd3f3" stop-opacity=".35"/><stop offset="1" stop-color="#9fd3f3" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="320" fill="url(#bg)"/><rect width="1280" height="320" fill="url(#glow)"/>
+<rect y="312" width="1280" height="8" fill="#c83538"/>
+<text x="72" y="92" fill="#9fd3f3" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3">AI20K · TRACK 5 · NGÀY 1</text>
+<text x="72" y="160" fill="#fff" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700">Data Governance</text>
+<text x="72" y="218" fill="#fff" font-family="Helvetica, Arial, sans-serif" font-size="40">Ai quyết định?</text>
+<text x="72" y="268" fill="#cfe0f2" font-family="Helvetica, Arial, sans-serif" font-size="20">Lỗi tồn tại → có người thấy → quyết định chính thức</text>
+<g font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#fff" text-anchor="middle">
+<circle cx="900" cy="110" r="44" fill="#fff" fill-opacity=".12" stroke="#9fd3f3"/><text x="900" y="116">Owner</text>
+<circle cx="1080" cy="110" r="44" fill="#fff" fill-opacity=".12" stroke="#9fd3f3"/><text x="1080" y="116">Steward</text>
+<circle cx="900" cy="230" r="44" fill="#fff" fill-opacity=".12" stroke="#9fd3f3"/><text x="900" y="236">Custodian</text>
+<circle cx="1080" cy="230" r="44" fill="#fff" fill-opacity=".12" stroke="#9fd3f3"/><text x="1080" y="236">Consumer</text>
+<circle cx="990" cy="170" r="30" fill="#c83538"/><text x="990" y="177" font-size="26" font-weight="700">?</text>
+</g></svg>

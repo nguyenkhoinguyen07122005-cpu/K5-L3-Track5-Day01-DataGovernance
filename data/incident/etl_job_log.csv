@@ -1,0 +1,282 @@
+run_id,job_name,run_date,data_date,started_at,ended_at,status,rows_in,rows_out,message,triggered_by
+R00001,ingest_paygw_settle,2026-01-06,2026-01-05,2026-01-06 01:30:00,2026-01-06 01:33:36,SUCCESS,531,531,,scheduler
+R00002,ingest_app_core,2026-01-06,2026-01-05,2026-01-06 01:32:00,2026-01-06 01:35:27,SUCCESS,155,155,,scheduler
+R00003,etl_revenue_daily,2026-01-06,2026-01-05,2026-01-06 01:55:00,2026-01-06 01:59:45,SUCCESS,686,686,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00004,dq_check_row_count,2026-01-06,2026-01-05,2026-01-06 02:10:00,2026-01-06 02:11:18,SUCCESS,686,686,row count within ±20% of 7-day average: PASS,scheduler
+R00005,ingest_paygw_settle,2026-01-07,2026-01-06,2026-01-07 01:30:00,2026-01-07 01:34:57,SUCCESS,522,522,,scheduler
+R00006,ingest_app_core,2026-01-07,2026-01-06,2026-01-07 01:32:00,2026-01-07 01:33:44,SUCCESS,139,139,,scheduler
+R00007,etl_revenue_daily,2026-01-07,2026-01-06,2026-01-07 01:55:00,2026-01-07 01:56:37,SUCCESS,661,661,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00008,dq_check_row_count,2026-01-07,2026-01-06,2026-01-07 02:10:00,2026-01-07 02:14:21,SUCCESS,661,661,row count within ±20% of 7-day average: PASS,scheduler
+R00009,ingest_paygw_settle,2026-01-08,2026-01-07,2026-01-08 01:30:00,2026-01-08 01:32:16,SUCCESS,535,535,,scheduler
+R00010,ingest_app_core,2026-01-08,2026-01-07,2026-01-08 01:32:00,2026-01-08 01:34:22,SUCCESS,158,158,,scheduler
+R00011,etl_revenue_daily,2026-01-08,2026-01-07,2026-01-08 01:55:00,2026-01-08 01:57:11,SUCCESS,693,693,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00012,dq_check_row_count,2026-01-08,2026-01-07,2026-01-08 02:10:00,2026-01-08 02:12:43,SUCCESS,693,693,row count within ±20% of 7-day average: PASS,scheduler
+R00013,ingest_paygw_settle,2026-01-09,2026-01-08,2026-01-09 01:30:00,2026-01-09 01:33:33,SUCCESS,487,487,,scheduler
+R00014,ingest_app_core,2026-01-09,2026-01-08,2026-01-09 01:32:00,2026-01-09 01:33:22,SUCCESS,162,162,,scheduler
+R00015,etl_revenue_daily,2026-01-09,2026-01-08,2026-01-09 01:55:00,2026-01-09 01:57:48,SUCCESS,649,649,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00016,dq_check_row_count,2026-01-09,2026-01-08,2026-01-09 02:10:00,2026-01-09 02:11:43,SUCCESS,649,649,row count within ±20% of 7-day average: PASS,scheduler
+R00017,ingest_paygw_settle,2026-01-10,2026-01-09,2026-01-10 01:30:00,2026-01-10 01:31:15,SUCCESS,481,481,,scheduler
+R00018,ingest_app_core,2026-01-10,2026-01-09,2026-01-10 01:32:00,2026-01-10 01:35:55,SUCCESS,139,139,,scheduler
+R00019,etl_revenue_daily,2026-01-10,2026-01-09,2026-01-10 01:55:00,2026-01-10 01:55:43,SUCCESS,620,620,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00020,dq_check_row_count,2026-01-10,2026-01-09,2026-01-10 02:10:00,2026-01-10 02:13:32,SUCCESS,620,620,row count within ±20% of 7-day average: PASS,scheduler
+R00021,ingest_paygw_settle,2026-01-11,2026-01-10,2026-01-11 01:30:00,2026-01-11 01:32:09,SUCCESS,305,305,,scheduler
+R00022,ingest_app_core,2026-01-11,2026-01-10,2026-01-11 01:32:00,2026-01-11 01:33:50,SUCCESS,94,94,,scheduler
+R00023,etl_revenue_daily,2026-01-11,2026-01-10,2026-01-11 01:55:00,2026-01-11 01:56:13,SUCCESS,399,399,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00024,dq_check_row_count,2026-01-11,2026-01-10,2026-01-11 02:10:00,2026-01-11 02:12:56,SUCCESS,399,399,row count within ±20% of 7-day average: PASS,scheduler
+R00025,ingest_paygw_settle,2026-01-12,2026-01-11,2026-01-12 01:30:00,2026-01-12 01:34:37,SUCCESS,288,288,,scheduler
+R00026,ingest_app_core,2026-01-12,2026-01-11,2026-01-12 01:32:00,2026-01-12 01:32:41,SUCCESS,98,98,,scheduler
+R00027,etl_revenue_daily,2026-01-12,2026-01-11,2026-01-12 01:55:00,2026-01-12 01:59:39,SUCCESS,386,386,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00028,dq_check_row_count,2026-01-12,2026-01-11,2026-01-12 02:10:00,2026-01-12 02:12:30,SUCCESS,386,386,row count within ±20% of 7-day average: PASS,scheduler
+R00029,ingest_paygw_settle,2026-01-13,2026-01-12,2026-01-13 01:30:00,2026-01-13 01:34:29,SUCCESS,500,500,,scheduler
+R00030,ingest_app_core,2026-01-13,2026-01-12,2026-01-13 01:32:00,2026-01-13 01:35:15,SUCCESS,152,152,,scheduler
+R00031,etl_revenue_daily,2026-01-13,2026-01-12,2026-01-13 01:55:00,2026-01-13 01:57:18,SUCCESS,652,652,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00032,dq_check_row_count,2026-01-13,2026-01-12,2026-01-13 02:10:00,2026-01-13 02:11:52,SUCCESS,652,652,row count within ±20% of 7-day average: PASS,scheduler
+R00033,ingest_paygw_settle,2026-01-14,2026-01-13,2026-01-14 01:30:00,2026-01-14 01:32:43,SUCCESS,482,482,,scheduler
+R00034,ingest_app_core,2026-01-14,2026-01-13,2026-01-14 01:32:00,2026-01-14 01:35:49,SUCCESS,137,137,,scheduler
+R00035,etl_revenue_daily,2026-01-14,2026-01-13,2026-01-14 01:55:00,2026-01-14 01:56:07,SUCCESS,619,619,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00036,dq_check_row_count,2026-01-14,2026-01-13,2026-01-14 02:10:00,2026-01-14 02:13:28,SUCCESS,619,619,row count within ±20% of 7-day average: PASS,scheduler
+R00037,ingest_paygw_settle,2026-01-15,2026-01-14,2026-01-15 01:30:00,2026-01-15 01:34:53,SUCCESS,520,520,,scheduler
+R00038,ingest_app_core,2026-01-15,2026-01-14,2026-01-15 01:32:00,2026-01-15 01:33:19,SUCCESS,147,147,,scheduler
+R00039,etl_revenue_daily,2026-01-15,2026-01-14,2026-01-15 01:55:00,2026-01-15 01:56:10,SUCCESS,667,667,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00040,dq_check_row_count,2026-01-15,2026-01-14,2026-01-15 02:10:00,2026-01-15 02:12:28,SUCCESS,667,667,row count within ±20% of 7-day average: PASS,scheduler
+R00041,ingest_paygw_settle,2026-01-16,2026-01-15,2026-01-16 01:30:00,2026-01-16 01:32:05,SUCCESS,480,480,,scheduler
+R00042,ingest_app_core,2026-01-16,2026-01-15,2026-01-16 01:32:00,2026-01-16 01:32:55,SUCCESS,145,145,,scheduler
+R00043,etl_revenue_daily,2026-01-16,2026-01-15,2026-01-16 01:55:00,2026-01-16 01:56:25,SUCCESS,625,625,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00044,dq_check_row_count,2026-01-16,2026-01-15,2026-01-16 02:10:00,2026-01-16 02:13:20,SUCCESS,625,625,row count within ±20% of 7-day average: PASS,scheduler
+R00045,ingest_paygw_settle,2026-01-17,2026-01-16,2026-01-17 01:30:00,2026-01-17 01:32:15,SUCCESS,540,540,,scheduler
+R00046,ingest_app_core,2026-01-17,2026-01-16,2026-01-17 01:32:00,2026-01-17 01:35:00,SUCCESS,151,151,,scheduler
+R00047,etl_revenue_daily,2026-01-17,2026-01-16,2026-01-17 01:55:00,2026-01-17 01:59:54,SUCCESS,691,691,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00048,dq_check_row_count,2026-01-17,2026-01-16,2026-01-17 02:10:00,2026-01-17 02:13:26,SUCCESS,691,691,row count within ±20% of 7-day average: PASS,scheduler
+R00049,ingest_paygw_settle,2026-01-18,2026-01-17,2026-01-18 01:30:00,2026-01-18 01:31:56,SUCCESS,284,284,,scheduler
+R00050,ingest_app_core,2026-01-18,2026-01-17,2026-01-18 01:32:00,2026-01-18 01:35:02,SUCCESS,97,97,,scheduler
+R00051,etl_revenue_daily,2026-01-18,2026-01-17,2026-01-18 01:55:00,2026-01-18 01:58:24,SUCCESS,381,381,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00052,dq_check_row_count,2026-01-18,2026-01-17,2026-01-18 02:10:00,2026-01-18 02:11:05,SUCCESS,381,381,row count within ±20% of 7-day average: PASS,scheduler
+R00053,ingest_paygw_settle,2026-01-19,2026-01-18,2026-01-19 01:30:00,2026-01-19 01:32:02,SUCCESS,311,311,,scheduler
+R00054,ingest_app_core,2026-01-19,2026-01-18,2026-01-19 01:32:00,2026-01-19 01:34:20,SUCCESS,87,87,,scheduler
+R00055,etl_revenue_daily,2026-01-19,2026-01-18,2026-01-19 01:55:00,2026-01-19 01:59:16,SUCCESS,398,398,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00056,dq_check_row_count,2026-01-19,2026-01-18,2026-01-19 02:10:00,2026-01-19 02:14:38,SUCCESS,398,398,row count within ±20% of 7-day average: PASS,scheduler
+R00057,ingest_paygw_settle,2026-01-20,2026-01-19,2026-01-20 01:30:00,2026-01-20 01:32:52,SUCCESS,476,476,,scheduler
+R00058,ingest_app_core,2026-01-20,2026-01-19,2026-01-20 01:32:00,2026-01-20 01:33:49,SUCCESS,167,167,,scheduler
+R00059,etl_revenue_daily,2026-01-20,2026-01-19,2026-01-20 01:55:00,2026-01-20 01:56:01,SUCCESS,643,643,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00060,dq_check_row_count,2026-01-20,2026-01-19,2026-01-20 02:10:00,2026-01-20 02:14:43,SUCCESS,643,643,row count within ±20% of 7-day average: PASS,scheduler
+R00061,ingest_paygw_settle,2026-01-21,2026-01-20,2026-01-21 01:30:00,2026-01-21 01:31:47,SUCCESS,493,493,,scheduler
+R00062,ingest_app_core,2026-01-21,2026-01-20,2026-01-21 01:32:00,2026-01-21 01:33:39,SUCCESS,154,154,,scheduler
+R00063,etl_revenue_daily,2026-01-21,2026-01-20,2026-01-21 01:55:00,2026-01-21 01:58:18,SUCCESS,647,647,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00064,dq_check_row_count,2026-01-21,2026-01-20,2026-01-21 02:10:00,2026-01-21 02:14:23,SUCCESS,647,647,row count within ±20% of 7-day average: PASS,scheduler
+R00065,ingest_paygw_settle,2026-01-22,2026-01-21,2026-01-22 01:30:00,2026-01-22 01:32:44,SUCCESS,521,521,,scheduler
+R00066,ingest_app_core,2026-01-22,2026-01-21,2026-01-22 01:32:00,2026-01-22 01:35:40,SUCCESS,161,161,,scheduler
+R00067,etl_revenue_daily,2026-01-22,2026-01-21,2026-01-22 01:55:00,2026-01-22 01:55:41,SUCCESS,682,682,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00068,dq_check_row_count,2026-01-22,2026-01-21,2026-01-22 02:10:00,2026-01-22 02:11:25,SUCCESS,682,682,row count within ±20% of 7-day average: PASS,scheduler
+R00069,ingest_paygw_settle,2026-01-23,2026-01-22,2026-01-23 01:30:00,2026-01-23 01:34:03,SUCCESS,473,473,,scheduler
+R00070,ingest_app_core,2026-01-23,2026-01-22,2026-01-23 01:32:00,2026-01-23 01:35:58,SUCCESS,146,146,,scheduler
+R00071,etl_revenue_daily,2026-01-23,2026-01-22,2026-01-23 01:55:00,2026-01-23 01:59:42,SUCCESS,619,619,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00072,dq_check_row_count,2026-01-23,2026-01-22,2026-01-23 02:10:00,2026-01-23 02:14:57,SUCCESS,619,619,row count within ±20% of 7-day average: PASS,scheduler
+R00073,ingest_paygw_settle,2026-01-24,2026-01-23,2026-01-24 01:30:00,2026-01-24 01:34:06,SUCCESS,502,502,,scheduler
+R00074,ingest_app_core,2026-01-24,2026-01-23,2026-01-24 01:32:00,2026-01-24 01:35:13,SUCCESS,149,149,,scheduler
+R00075,etl_revenue_daily,2026-01-24,2026-01-23,2026-01-24 01:55:00,2026-01-24 01:55:43,SUCCESS,651,651,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00076,dq_check_row_count,2026-01-24,2026-01-23,2026-01-24 02:10:00,2026-01-24 02:13:19,SUCCESS,651,651,row count within ±20% of 7-day average: PASS,scheduler
+R00077,ingest_paygw_settle,2026-01-25,2026-01-24,2026-01-25 01:30:00,2026-01-25 01:33:36,SUCCESS,283,283,,scheduler
+R00078,ingest_app_core,2026-01-25,2026-01-24,2026-01-25 01:32:00,2026-01-25 01:33:57,SUCCESS,86,86,,scheduler
+R00079,etl_revenue_daily,2026-01-25,2026-01-24,2026-01-25 01:55:00,2026-01-25 01:59:55,SUCCESS,369,369,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00080,dq_check_row_count,2026-01-25,2026-01-24,2026-01-25 02:10:00,2026-01-25 02:15:00,SUCCESS,369,369,row count within ±20% of 7-day average: PASS,scheduler
+R00081,ingest_paygw_settle,2026-01-26,2026-01-25,2026-01-26 01:30:00,2026-01-26 01:31:33,SUCCESS,283,283,,scheduler
+R00082,ingest_app_core,2026-01-26,2026-01-25,2026-01-26 01:32:00,2026-01-26 01:33:35,SUCCESS,92,92,,scheduler
+R00083,etl_revenue_daily,2026-01-26,2026-01-25,2026-01-26 01:55:00,2026-01-26 01:58:38,SUCCESS,375,375,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00084,dq_check_row_count,2026-01-26,2026-01-25,2026-01-26 02:10:00,2026-01-26 02:10:52,SUCCESS,375,375,row count within ±20% of 7-day average: PASS,scheduler
+R00085,ingest_paygw_settle,2026-01-27,2026-01-26,2026-01-27 01:30:00,2026-01-27 01:33:57,SUCCESS,482,482,,scheduler
+R00086,ingest_app_core,2026-01-27,2026-01-26,2026-01-27 01:32:00,2026-01-27 01:35:26,SUCCESS,140,140,,scheduler
+R00087,etl_revenue_daily,2026-01-27,2026-01-26,2026-01-27 01:55:00,2026-01-27 01:56:17,SUCCESS,622,622,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00088,dq_check_row_count,2026-01-27,2026-01-26,2026-01-27 02:10:00,2026-01-27 02:11:56,SUCCESS,622,622,row count within ±20% of 7-day average: PASS,scheduler
+R00089,ingest_paygw_settle,2026-01-28,2026-01-27,2026-01-28 01:30:00,2026-01-28 01:31:43,SUCCESS,521,521,,scheduler
+R00090,ingest_app_core,2026-01-28,2026-01-27,2026-01-28 01:32:00,2026-01-28 01:33:38,SUCCESS,164,164,,scheduler
+R00091,etl_revenue_daily,2026-01-28,2026-01-27,2026-01-28 01:55:00,2026-01-28 01:57:35,SUCCESS,685,685,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00092,dq_check_row_count,2026-01-28,2026-01-27,2026-01-28 02:10:00,2026-01-28 02:11:04,SUCCESS,685,685,row count within ±20% of 7-day average: PASS,scheduler
+R00093,ingest_paygw_settle,2026-01-29,2026-01-28,2026-01-29 01:30:00,2026-01-29 01:32:20,SUCCESS,509,509,,scheduler
+R00094,ingest_app_core,2026-01-29,2026-01-28,2026-01-29 01:32:00,2026-01-29 01:34:38,SUCCESS,160,160,,scheduler
+R00095,etl_revenue_daily,2026-01-29,2026-01-28,2026-01-29 01:55:00,2026-01-29 01:56:51,SUCCESS,669,669,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00096,dq_check_row_count,2026-01-29,2026-01-28,2026-01-29 02:10:00,2026-01-29 02:13:19,SUCCESS,669,669,row count within ±20% of 7-day average: PASS,scheduler
+R00097,ingest_paygw_settle,2026-01-30,2026-01-29,2026-01-30 01:30:00,2026-01-30 01:31:39,SUCCESS,475,475,,scheduler
+R00098,ingest_app_core,2026-01-30,2026-01-29,2026-01-30 01:32:00,2026-01-30 01:34:55,SUCCESS,139,139,,scheduler
+R00099,etl_revenue_daily,2026-01-30,2026-01-29,2026-01-30 01:55:00,2026-01-30 01:56:27,SUCCESS,614,614,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00100,dq_check_row_count,2026-01-30,2026-01-29,2026-01-30 02:10:00,2026-01-30 02:12:49,SUCCESS,614,614,row count within ±20% of 7-day average: PASS,scheduler
+R00101,ingest_paygw_settle,2026-01-31,2026-01-30,2026-01-31 01:30:00,2026-01-31 01:34:09,SUCCESS,493,493,,scheduler
+R00102,ingest_app_core,2026-01-31,2026-01-30,2026-01-31 01:32:00,2026-01-31 01:33:35,SUCCESS,145,145,,scheduler
+R00103,etl_revenue_daily,2026-01-31,2026-01-30,2026-01-31 01:55:00,2026-01-31 01:56:17,SUCCESS,638,638,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00104,dq_check_row_count,2026-01-31,2026-01-30,2026-01-31 02:10:00,2026-01-31 02:12:50,SUCCESS,638,638,row count within ±20% of 7-day average: PASS,scheduler
+R00105,ingest_paygw_settle,2026-02-01,2026-01-31,2026-02-01 01:30:00,2026-02-01 01:31:17,SUCCESS,303,303,,scheduler
+R00106,ingest_app_core,2026-02-01,2026-01-31,2026-02-01 01:32:00,2026-02-01 01:36:21,SUCCESS,98,98,,scheduler
+R00107,etl_revenue_daily,2026-02-01,2026-01-31,2026-02-01 01:55:00,2026-02-01 01:59:33,SUCCESS,401,401,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00108,dq_check_row_count,2026-02-01,2026-01-31,2026-02-01 02:10:00,2026-02-01 02:14:41,SUCCESS,401,401,row count within ±20% of 7-day average: PASS,scheduler
+R00109,ingest_paygw_settle,2026-02-02,2026-02-01,2026-02-02 01:30:00,2026-02-02 01:33:30,SUCCESS,318,318,,scheduler
+R00110,ingest_app_core,2026-02-02,2026-02-01,2026-02-02 01:32:00,2026-02-02 01:36:08,SUCCESS,89,89,,scheduler
+R00111,etl_revenue_daily,2026-02-02,2026-02-01,2026-02-02 01:55:00,2026-02-02 01:57:56,SUCCESS,407,407,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00112,dq_check_row_count,2026-02-02,2026-02-01,2026-02-02 02:10:00,2026-02-02 02:11:40,SUCCESS,407,407,row count within ±20% of 7-day average: PASS,scheduler
+R00113,ingest_paygw_settle,2026-02-03,2026-02-02,2026-02-03 01:30:00,2026-02-03 01:33:21,SUCCESS,472,472,,scheduler
+R00114,ingest_app_core,2026-02-03,2026-02-02,2026-02-03 01:32:00,2026-02-03 01:35:10,SUCCESS,140,140,,scheduler
+R00115,etl_revenue_daily,2026-02-03,2026-02-02,2026-02-03 01:55:00,2026-02-03 01:58:11,SUCCESS,612,612,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00116,dq_check_row_count,2026-02-03,2026-02-02,2026-02-03 02:10:00,2026-02-03 02:14:25,SUCCESS,612,612,row count within ±20% of 7-day average: PASS,scheduler
+R00117,ingest_paygw_settle,2026-02-04,2026-02-03,2026-02-04 01:30:00,2026-02-04 01:31:40,SUCCESS,486,486,,scheduler
+R00118,ingest_app_core,2026-02-04,2026-02-03,2026-02-04 01:32:00,2026-02-04 01:34:58,SUCCESS,160,160,,scheduler
+R00119,etl_revenue_daily,2026-02-04,2026-02-03,2026-02-04 01:55:00,2026-02-04 01:57:03,SUCCESS,646,646,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00120,dq_check_row_count,2026-02-04,2026-02-03,2026-02-04 02:10:00,2026-02-04 02:10:47,SUCCESS,646,646,row count within ±20% of 7-day average: PASS,scheduler
+R00121,ingest_paygw_settle,2026-02-05,2026-02-04,2026-02-05 01:30:00,2026-02-05 01:34:31,SUCCESS,493,493,,scheduler
+R00122,ingest_app_core,2026-02-05,2026-02-04,2026-02-05 01:32:00,2026-02-05 01:36:45,SUCCESS,138,138,,scheduler
+R00123,etl_revenue_daily,2026-02-05,2026-02-04,2026-02-05 01:55:00,2026-02-05 01:57:53,SUCCESS,631,631,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00124,dq_check_row_count,2026-02-05,2026-02-04,2026-02-05 02:10:00,2026-02-05 02:11:38,SUCCESS,631,631,row count within ±20% of 7-day average: PASS,scheduler
+R00125,ingest_paygw_settle,2026-02-06,2026-02-05,2026-02-06 01:30:00,2026-02-06 01:33:22,SUCCESS,478,478,,scheduler
+R00126,ingest_app_core,2026-02-06,2026-02-05,2026-02-06 01:32:00,2026-02-06 01:32:41,SUCCESS,168,168,,scheduler
+R00127,etl_revenue_daily,2026-02-06,2026-02-05,2026-02-06 01:55:00,2026-02-06 01:59:28,SUCCESS,646,646,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00128,dq_check_row_count,2026-02-06,2026-02-05,2026-02-06 02:10:00,2026-02-06 02:10:57,SUCCESS,646,646,row count within ±20% of 7-day average: PASS,scheduler
+R00129,ingest_paygw_settle,2026-02-07,2026-02-06,2026-02-07 01:30:00,2026-02-07 01:33:21,SUCCESS,519,519,,scheduler
+R00130,ingest_app_core,2026-02-07,2026-02-06,2026-02-07 01:32:00,2026-02-07 01:35:58,SUCCESS,148,148,,scheduler
+R00131,etl_revenue_daily,2026-02-07,2026-02-06,2026-02-07 01:55:00,2026-02-07 01:57:40,SUCCESS,667,667,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00132,dq_check_row_count,2026-02-07,2026-02-06,2026-02-07 02:10:00,2026-02-07 02:12:19,SUCCESS,667,667,row count within ±20% of 7-day average: PASS,scheduler
+R00133,ingest_paygw_settle,2026-02-08,2026-02-07,2026-02-08 01:30:00,2026-02-08 01:31:55,SUCCESS,312,312,,scheduler
+R00134,ingest_app_core,2026-02-08,2026-02-07,2026-02-08 01:32:00,2026-02-08 01:33:40,SUCCESS,84,84,,scheduler
+R00135,etl_revenue_daily,2026-02-08,2026-02-07,2026-02-08 01:55:00,2026-02-08 01:56:44,SUCCESS,396,396,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00136,dq_check_row_count,2026-02-08,2026-02-07,2026-02-08 02:10:00,2026-02-08 02:13:10,SUCCESS,396,396,row count within ±20% of 7-day average: PASS,scheduler
+R00137,ingest_paygw_settle,2026-02-09,2026-02-08,2026-02-09 01:30:00,2026-02-09 01:33:26,SUCCESS,325,325,,scheduler
+R00138,ingest_app_core,2026-02-09,2026-02-08,2026-02-09 01:32:00,2026-02-09 01:33:55,SUCCESS,93,93,,scheduler
+R00139,etl_revenue_daily,2026-02-09,2026-02-08,2026-02-09 01:55:00,2026-02-09 01:59:36,SUCCESS,418,418,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00140,dq_check_row_count,2026-02-09,2026-02-08,2026-02-09 02:10:00,2026-02-09 02:10:46,SUCCESS,418,418,row count within ±20% of 7-day average: PASS,scheduler
+R00141,ingest_paygw_settle,2026-02-10,2026-02-09,2026-02-10 01:30:00,2026-02-10 01:33:27,SUCCESS,548,548,,scheduler
+R00142,ingest_app_core,2026-02-10,2026-02-09,2026-02-10 01:32:00,2026-02-10 01:34:19,SUCCESS,155,155,,scheduler
+R00143,etl_revenue_daily,2026-02-10,2026-02-09,2026-02-10 01:55:00,2026-02-10 01:59:55,SUCCESS,703,703,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00144,dq_check_row_count,2026-02-10,2026-02-09,2026-02-10 02:10:00,2026-02-10 02:13:25,SUCCESS,703,703,row count within ±20% of 7-day average: PASS,scheduler
+R00145,ingest_paygw_settle,2026-02-11,2026-02-10,2026-02-11 01:30:00,2026-02-11 01:31:37,SUCCESS,512,512,,scheduler
+R00146,ingest_app_core,2026-02-11,2026-02-10,2026-02-11 01:32:00,2026-02-11 01:34:00,SUCCESS,140,140,,scheduler
+R00147,etl_revenue_daily,2026-02-11,2026-02-10,2026-02-11 01:55:00,2026-02-11 01:58:42,SUCCESS,652,652,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00148,dq_check_row_count,2026-02-11,2026-02-10,2026-02-11 02:10:00,2026-02-11 02:13:24,SUCCESS,652,652,row count within ±20% of 7-day average: PASS,scheduler
+R00149,ingest_paygw_settle,2026-02-12,2026-02-11,2026-02-12 01:30:00,2026-02-12 01:31:00,SUCCESS,473,473,,scheduler
+R00150,ingest_app_core,2026-02-12,2026-02-11,2026-02-12 01:32:00,2026-02-12 01:35:24,SUCCESS,138,138,,scheduler
+R00151,etl_revenue_daily,2026-02-12,2026-02-11,2026-02-12 01:55:00,2026-02-12 01:59:40,SUCCESS,611,611,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00152,dq_check_row_count,2026-02-12,2026-02-11,2026-02-12 02:10:00,2026-02-12 02:13:27,SUCCESS,611,611,row count within ±20% of 7-day average: PASS,scheduler
+R00153,ingest_paygw_settle,2026-02-13,2026-02-12,2026-02-13 01:30:00,2026-02-13 01:31:20,SUCCESS,492,492,,scheduler
+R00154,ingest_app_core,2026-02-13,2026-02-12,2026-02-13 01:32:00,2026-02-13 01:34:31,SUCCESS,148,148,,scheduler
+R00155,etl_revenue_daily,2026-02-13,2026-02-12,2026-02-13 01:55:00,2026-02-13 01:57:56,SUCCESS,640,640,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00156,dq_check_row_count,2026-02-13,2026-02-12,2026-02-13 02:10:00,2026-02-13 02:14:54,SUCCESS,640,640,row count within ±20% of 7-day average: PASS,scheduler
+R00157,ingest_paygw_settle,2026-02-14,2026-02-13,2026-02-14 01:30:00,2026-02-14 01:34:39,SUCCESS,515,515,,scheduler
+R00158,ingest_app_core,2026-02-14,2026-02-13,2026-02-14 01:32:00,2026-02-14 01:36:31,SUCCESS,143,143,,scheduler
+R00159,etl_revenue_daily,2026-02-14,2026-02-13,2026-02-14 01:55:00,2026-02-14 02:00:00,SUCCESS,658,658,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00160,dq_check_row_count,2026-02-14,2026-02-13,2026-02-14 02:10:00,2026-02-14 02:12:28,SUCCESS,658,658,row count within ±20% of 7-day average: PASS,scheduler
+R00161,ingest_paygw_settle,2026-02-15,2026-02-14,2026-02-15 01:30:00,2026-02-15 01:34:51,SUCCESS,308,308,,scheduler
+R00162,ingest_app_core,2026-02-15,2026-02-14,2026-02-15 01:32:00,2026-02-15 01:35:52,SUCCESS,86,86,,scheduler
+R00163,etl_revenue_daily,2026-02-15,2026-02-14,2026-02-15 01:55:00,2026-02-15 01:57:05,SUCCESS,394,394,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00164,dq_check_row_count,2026-02-15,2026-02-14,2026-02-15 02:10:00,2026-02-15 02:14:57,SUCCESS,394,394,row count within ±20% of 7-day average: PASS,scheduler
+R00165,ingest_paygw_settle,2026-02-16,2026-02-15,2026-02-16 01:30:00,2026-02-16 01:30:46,SUCCESS,300,300,,scheduler
+R00166,ingest_app_core,2026-02-16,2026-02-15,2026-02-16 01:32:00,2026-02-16 01:33:24,SUCCESS,82,82,,scheduler
+R00167,etl_revenue_daily,2026-02-16,2026-02-15,2026-02-16 01:55:00,2026-02-16 01:59:16,SUCCESS,382,382,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00168,dq_check_row_count,2026-02-16,2026-02-15,2026-02-16 02:10:00,2026-02-16 02:12:10,SUCCESS,382,382,row count within ±20% of 7-day average: PASS,scheduler
+R00169,ingest_paygw_settle,2026-02-17,2026-02-16,2026-02-17 01:30:00,2026-02-17 01:31:21,SUCCESS,508,508,,scheduler
+R00170,ingest_app_core,2026-02-17,2026-02-16,2026-02-17 01:32:00,2026-02-17 01:34:16,SUCCESS,161,161,,scheduler
+R00171,etl_revenue_daily,2026-02-17,2026-02-16,2026-02-17 01:55:00,2026-02-17 01:58:17,SUCCESS,669,669,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00172,dq_check_row_count,2026-02-17,2026-02-16,2026-02-17 02:10:00,2026-02-17 02:11:11,SUCCESS,669,669,row count within ±20% of 7-day average: PASS,scheduler
+R00173,ingest_paygw_settle,2026-02-18,2026-02-17,2026-02-18 01:30:00,2026-02-18 01:31:51,SUCCESS,507,507,,scheduler
+R00174,ingest_app_core,2026-02-18,2026-02-17,2026-02-18 01:32:00,2026-02-18 01:34:30,SUCCESS,163,163,,scheduler
+R00175,etl_revenue_daily,2026-02-18,2026-02-17,2026-02-18 01:55:00,2026-02-18 01:57:10,SUCCESS,670,670,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00176,dq_check_row_count,2026-02-18,2026-02-17,2026-02-18 02:10:00,2026-02-18 02:14:31,SUCCESS,670,670,row count within ±20% of 7-day average: PASS,scheduler
+R00177,ingest_paygw_settle,2026-02-19,2026-02-18,2026-02-19 01:30:00,2026-02-19 01:31:57,SUCCESS,484,484,,scheduler
+R00178,ingest_app_core,2026-02-19,2026-02-18,2026-02-19 01:32:00,2026-02-19 01:34:56,SUCCESS,161,161,,scheduler
+R00179,etl_revenue_daily,2026-02-19,2026-02-18,2026-02-19 01:55:00,2026-02-19 01:56:27,SUCCESS,645,645,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00180,dq_check_row_count,2026-02-19,2026-02-18,2026-02-19 02:10:00,2026-02-19 02:15:00,SUCCESS,645,645,row count within ±20% of 7-day average: PASS,scheduler
+R00181,ingest_paygw_settle,2026-02-20,2026-02-19,2026-02-20 01:30:00,2026-02-20 01:31:04,SUCCESS,512,512,,scheduler
+R00182,ingest_app_core,2026-02-20,2026-02-19,2026-02-20 01:32:00,2026-02-20 01:34:25,SUCCESS,161,161,,scheduler
+R00183,etl_revenue_daily,2026-02-20,2026-02-19,2026-02-20 01:55:00,2026-02-20 01:59:17,SUCCESS,673,673,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00184,dq_check_row_count,2026-02-20,2026-02-19,2026-02-20 02:10:00,2026-02-20 02:11:23,SUCCESS,673,673,row count within ±20% of 7-day average: PASS,scheduler
+R00185,ingest_paygw_settle,2026-02-21,2026-02-20,2026-02-21 01:30:00,2026-02-21 01:32:03,SUCCESS,496,496,,scheduler
+R00186,ingest_app_core,2026-02-21,2026-02-20,2026-02-21 01:32:00,2026-02-21 01:32:43,SUCCESS,159,159,,scheduler
+R00187,etl_revenue_daily,2026-02-21,2026-02-20,2026-02-21 01:55:00,2026-02-21 01:59:07,SUCCESS,655,655,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00188,dq_check_row_count,2026-02-21,2026-02-20,2026-02-21 02:10:00,2026-02-21 02:10:59,SUCCESS,655,655,row count within ±20% of 7-day average: PASS,scheduler
+R00189,ingest_paygw_settle,2026-02-22,2026-02-21,2026-02-22 01:30:00,2026-02-22 01:31:23,SUCCESS,316,316,,scheduler
+R00190,ingest_app_core,2026-02-22,2026-02-21,2026-02-22 01:32:00,2026-02-22 01:35:07,SUCCESS,86,86,,scheduler
+R00191,etl_revenue_daily,2026-02-22,2026-02-21,2026-02-22 01:55:00,2026-02-22 01:59:02,SUCCESS,402,402,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00192,dq_check_row_count,2026-02-22,2026-02-21,2026-02-22 02:10:00,2026-02-22 02:11:35,SUCCESS,402,402,row count within ±20% of 7-day average: PASS,scheduler
+R00193,ingest_paygw_settle,2026-02-23,2026-02-22,2026-02-23 01:30:00,2026-02-23 01:33:12,SUCCESS,301,301,,scheduler
+R00194,ingest_app_core,2026-02-23,2026-02-22,2026-02-23 01:32:00,2026-02-23 01:33:02,SUCCESS,85,85,,scheduler
+R00195,etl_revenue_daily,2026-02-23,2026-02-22,2026-02-23 01:55:00,2026-02-23 01:58:13,SUCCESS,386,386,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00196,dq_check_row_count,2026-02-23,2026-02-22,2026-02-23 02:10:00,2026-02-23 02:14:56,SUCCESS,386,386,row count within ±20% of 7-day average: PASS,scheduler
+R00197,ingest_paygw_settle,2026-02-24,2026-02-23,2026-02-24 01:30:00,2026-02-24 01:33:26,SUCCESS,497,497,,scheduler
+R00198,ingest_app_core,2026-02-24,2026-02-23,2026-02-24 01:32:00,2026-02-24 01:34:40,SUCCESS,161,161,,scheduler
+R00199,etl_revenue_daily,2026-02-24,2026-02-23,2026-02-24 01:55:00,2026-02-24 01:58:49,SUCCESS,658,658,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00200,dq_check_row_count,2026-02-24,2026-02-23,2026-02-24 02:10:00,2026-02-24 02:13:48,SUCCESS,658,658,row count within ±20% of 7-day average: PASS,scheduler
+R00201,ingest_paygw_settle,2026-02-25,2026-02-24,2026-02-25 01:30:00,2026-02-25 01:33:42,WARN,492,492,"schema drift in paygw_settle_W03_20260224.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00202,ingest_app_core,2026-02-25,2026-02-24,2026-02-25 01:32:00,2026-02-25 01:34:32,SUCCESS,142,142,,scheduler
+R00203,etl_revenue_daily,2026-02-25,2026-02-24,2026-02-25 01:55:00,2026-02-25 01:58:14,SUCCESS,634,634,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00204,dq_check_row_count,2026-02-25,2026-02-24,2026-02-25 02:10:00,2026-02-25 02:12:49,SUCCESS,634,634,row count within ±20% of 7-day average: PASS,scheduler
+R00205,ingest_paygw_settle,2026-02-26,2026-02-25,2026-02-26 01:30:00,2026-02-26 01:31:47,WARN,534,534,"schema drift in paygw_settle_W03_20260225.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00206,ingest_app_core,2026-02-26,2026-02-25,2026-02-26 01:32:00,2026-02-26 01:36:00,SUCCESS,150,150,,scheduler
+R00207,etl_revenue_daily,2026-02-26,2026-02-25,2026-02-26 01:55:00,2026-02-26 01:59:39,SUCCESS,684,684,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00208,dq_check_row_count,2026-02-26,2026-02-25,2026-02-26 02:10:00,2026-02-26 02:12:47,SUCCESS,684,684,row count within ±20% of 7-day average: PASS,scheduler
+R00209,ingest_paygw_settle,2026-02-27,2026-02-26,2026-02-27 01:30:00,2026-02-27 01:34:12,WARN,527,527,"schema drift in paygw_settle_W03_20260226.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00210,ingest_app_core,2026-02-27,2026-02-26,2026-02-27 01:32:00,2026-02-27 01:33:11,SUCCESS,148,148,,scheduler
+R00211,etl_revenue_daily,2026-02-27,2026-02-26,2026-02-27 01:55:00,2026-02-27 01:57:59,SUCCESS,675,675,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00212,dq_check_row_count,2026-02-27,2026-02-26,2026-02-27 02:10:00,2026-02-27 02:14:11,SUCCESS,675,675,row count within ±20% of 7-day average: PASS,scheduler
+R00213,ingest_paygw_settle,2026-02-28,2026-02-27,2026-02-28 01:30:00,2026-02-28 01:32:58,WARN,504,504,"schema drift in paygw_settle_W03_20260227.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00214,ingest_app_core,2026-02-28,2026-02-27,2026-02-28 01:32:00,2026-02-28 01:33:17,SUCCESS,145,145,,scheduler
+R00215,etl_revenue_daily,2026-02-28,2026-02-27,2026-02-28 01:55:00,2026-02-28 01:55:53,SUCCESS,649,649,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00216,dq_check_row_count,2026-02-28,2026-02-27,2026-02-28 02:10:00,2026-02-28 02:14:41,SUCCESS,649,649,row count within ±20% of 7-day average: PASS,scheduler
+R00217,ingest_paygw_settle,2026-03-01,2026-02-28,2026-03-01 01:30:00,2026-03-01 01:31:51,WARN,300,300,"schema drift in paygw_settle_W03_20260228.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00218,ingest_app_core,2026-03-01,2026-02-28,2026-03-01 01:32:00,2026-03-01 01:32:57,SUCCESS,97,97,,scheduler
+R00219,etl_revenue_daily,2026-03-01,2026-02-28,2026-03-01 01:55:00,2026-03-01 01:57:25,SUCCESS,397,397,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00220,dq_check_row_count,2026-03-01,2026-02-28,2026-03-01 02:10:00,2026-03-01 02:11:54,SUCCESS,397,397,row count within ±20% of 7-day average: PASS,scheduler
+R00221,ingest_paygw_settle,2026-03-02,2026-03-01,2026-03-02 01:30:00,2026-03-02 01:30:55,WARN,291,291,"schema drift in paygw_settle_W03_20260301.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued; expected file paygw_settle_W05_20260301.csv not found",scheduler
+R00222,ingest_app_core,2026-03-02,2026-03-01,2026-03-02 01:32:00,2026-03-02 01:33:15,SUCCESS,91,91,,scheduler
+R00223,etl_revenue_daily,2026-03-02,2026-03-01,2026-03-02 01:55:00,2026-03-02 01:59:13,SUCCESS,382,382,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00224,dq_check_row_count,2026-03-02,2026-03-01,2026-03-02 02:10:00,2026-03-02 02:11:24,SUCCESS,382,382,row count within ±20% of 7-day average: PASS,scheduler
+R00225,ingest_paygw_settle,2026-03-03,2026-03-02,2026-03-03 01:30:00,2026-03-03 01:34:20,WARN,485,485,"schema drift in paygw_settle_W03_20260302.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued; expected file paygw_settle_W05_20260302.csv not found",scheduler
+R00226,ingest_app_core,2026-03-03,2026-03-02,2026-03-03 01:32:00,2026-03-03 01:34:53,SUCCESS,161,161,,scheduler
+R00227,etl_revenue_daily,2026-03-03,2026-03-02,2026-03-03 01:55:00,2026-03-03 01:57:01,SUCCESS,646,646,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00228,dq_check_row_count,2026-03-03,2026-03-02,2026-03-03 02:10:00,2026-03-03 02:12:11,SUCCESS,646,646,row count within ±20% of 7-day average: PASS,scheduler
+R00229,ingest_paygw_settle,2026-03-04,2026-03-03,2026-03-04 01:30:00,2026-03-04 01:32:03,WARN,526,526,"schema drift in paygw_settle_W03_20260303.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued; expected file paygw_settle_W05_20260303.csv not found",scheduler
+R00230,ingest_app_core,2026-03-04,2026-03-03,2026-03-04 01:32:00,2026-03-04 01:32:58,SUCCESS,155,155,,scheduler
+R00231,etl_revenue_daily,2026-03-04,2026-03-03,2026-03-04 01:55:00,2026-03-04 01:56:51,SUCCESS,681,681,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00232,dq_check_row_count,2026-03-04,2026-03-03,2026-03-04 02:10:00,2026-03-04 02:10:48,SUCCESS,681,681,row count within ±20% of 7-day average: PASS,scheduler
+R00233,ingest_paygw_settle,2026-03-05,2026-03-04,2026-03-05 01:30:00,2026-03-05 01:32:21,WARN,477,477,"schema drift in paygw_settle_W03_20260304.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued; expected file paygw_settle_W05_20260304.csv not found",scheduler
+R00234,ingest_app_core,2026-03-05,2026-03-04,2026-03-05 01:32:00,2026-03-05 01:33:14,SUCCESS,143,143,,scheduler
+R00235,etl_revenue_daily,2026-03-05,2026-03-04,2026-03-05 01:55:00,2026-03-05 01:59:29,SUCCESS,620,620,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00236,dq_check_row_count,2026-03-05,2026-03-04,2026-03-05 02:10:00,2026-03-05 02:13:11,SUCCESS,620,620,row count within ±20% of 7-day average: PASS,scheduler
+R00237,config_change,2026-03-05,,2026-03-05 10:12:00,2026-03-05 10:12:05,SUCCESS,0,0,W05 removed from expected-file list (contract ended),DE-ONCALL-02
+R00238,ingest_paygw_settle,2026-03-06,2026-03-05,2026-03-06 01:30:00,2026-03-06 01:31:53,WARN,513,513,"schema drift in paygw_settle_W03_20260305.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00239,ingest_app_core,2026-03-06,2026-03-05,2026-03-06 01:32:00,2026-03-06 01:35:50,SUCCESS,164,164,,scheduler
+R00240,etl_revenue_daily,2026-03-06,2026-03-05,2026-03-06 01:55:00,2026-03-06 01:58:47,SUCCESS,677,677,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00241,dq_check_row_count,2026-03-06,2026-03-05,2026-03-06 02:10:00,2026-03-06 02:12:25,SUCCESS,677,677,row count within ±20% of 7-day average: PASS,scheduler
+R00242,ingest_paygw_settle,2026-03-07,2026-03-06,2026-03-07 01:30:00,2026-03-07 01:33:44,WARN,485,485,"schema drift in paygw_settle_W03_20260306.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00243,ingest_app_core,2026-03-07,2026-03-06,2026-03-07 01:32:00,2026-03-07 01:36:16,SUCCESS,140,140,,scheduler
+R00244,etl_revenue_daily,2026-03-07,2026-03-06,2026-03-07 01:55:00,2026-03-07 01:56:24,SUCCESS,625,625,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00245,dq_check_row_count,2026-03-07,2026-03-06,2026-03-07 02:10:00,2026-03-07 02:13:49,SUCCESS,625,625,row count within ±20% of 7-day average: PASS,scheduler
+R00246,ingest_paygw_settle,2026-03-08,2026-03-07,2026-03-08 01:30:00,2026-03-08 01:34:20,WARN,308,308,"schema drift in paygw_settle_W03_20260307.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00247,ingest_app_core,2026-03-08,2026-03-07,2026-03-08 01:32:00,2026-03-08 01:33:59,SUCCESS,98,98,,scheduler
+R00248,etl_revenue_daily,2026-03-08,2026-03-07,2026-03-08 01:55:00,2026-03-08 01:58:15,SUCCESS,406,406,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00249,dq_check_row_count,2026-03-08,2026-03-07,2026-03-08 02:10:00,2026-03-08 02:13:57,SUCCESS,406,406,row count within ±20% of 7-day average: PASS,scheduler
+R00250,ingest_paygw_settle,2026-03-09,2026-03-08,2026-03-09 01:30:00,2026-03-09 01:34:45,WARN,310,310,"schema drift in paygw_settle_W03_20260308.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00251,ingest_app_core,2026-03-09,2026-03-08,2026-03-09 01:32:00,2026-03-09 01:33:48,SUCCESS,91,91,,scheduler
+R00252,etl_revenue_daily,2026-03-09,2026-03-08,2026-03-09 01:55:00,2026-03-09 01:57:16,SUCCESS,401,401,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00253,dq_check_row_count,2026-03-09,2026-03-08,2026-03-09 02:10:00,2026-03-09 02:13:56,SUCCESS,401,401,row count within ±20% of 7-day average: PASS,scheduler
+R00254,ingest_paygw_settle,2026-03-10,2026-03-09,2026-03-10 01:30:00,2026-03-10 01:31:30,WARN,470,470,"schema drift in paygw_settle_W03_20260309.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00255,ingest_app_core,2026-03-10,2026-03-09,2026-03-10 01:32:00,2026-03-10 01:34:50,SUCCESS,155,155,,scheduler
+R00256,etl_revenue_daily,2026-03-10,2026-03-09,2026-03-10 01:55:00,2026-03-10 01:57:37,SUCCESS,625,625,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00257,dq_check_row_count,2026-03-10,2026-03-09,2026-03-10 02:10:00,2026-03-10 02:11:29,SUCCESS,625,625,row count within ±20% of 7-day average: PASS,scheduler
+R00258,ingest_paygw_settle,2026-03-11,2026-03-10,2026-03-11 01:30:00,2026-03-11 01:34:14,WARN,505,505,"schema drift in paygw_settle_W03_20260310.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00259,ingest_app_core,2026-03-11,2026-03-10,2026-03-11 01:32:00,2026-03-11 01:35:46,SUCCESS,142,142,,scheduler
+R00260,etl_revenue_daily,2026-03-11,2026-03-10,2026-03-11 01:55:00,2026-03-11 01:57:07,SUCCESS,647,647,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00261,dq_check_row_count,2026-03-11,2026-03-10,2026-03-11 02:10:00,2026-03-11 02:12:48,SUCCESS,647,647,row count within ±20% of 7-day average: PASS,scheduler
+R00262,ingest_paygw_settle,2026-03-12,2026-03-11,2026-03-12 01:30:00,2026-03-12 01:32:17,WARN,489,489,"schema drift in paygw_settle_W03_20260311.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00263,ingest_app_core,2026-03-12,2026-03-11,2026-03-12 01:32:00,2026-03-12 01:35:20,SUCCESS,155,155,,scheduler
+R00264,etl_revenue_daily,2026-03-12,2026-03-11,2026-03-12 01:55:00,2026-03-12 01:58:21,SUCCESS,644,644,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00265,dq_check_row_count,2026-03-12,2026-03-11,2026-03-12 02:10:00,2026-03-12 02:14:18,SUCCESS,644,644,row count within ±20% of 7-day average: PASS,scheduler
+R00266,ingest_paygw_settle,2026-03-13,2026-03-12,2026-03-13 01:30:00,2026-03-13 01:34:54,WARN,517,517,"schema drift in paygw_settle_W03_20260312.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00267,ingest_app_core,2026-03-13,2026-03-12,2026-03-13 01:32:00,2026-03-13 01:36:44,SUCCESS,152,152,,scheduler
+R00268,etl_revenue_daily,2026-03-13,2026-03-12,2026-03-13 01:55:00,2026-03-13 01:59:26,SUCCESS,669,669,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00269,dq_check_row_count,2026-03-13,2026-03-12,2026-03-13 02:10:00,2026-03-13 02:12:39,SUCCESS,669,669,row count within ±20% of 7-day average: PASS,scheduler
+R00270,ingest_paygw_settle,2026-03-14,2026-03-13,2026-03-14 01:30:00,2026-03-14 01:31:46,WARN,489,489,"schema drift in paygw_settle_W03_20260313.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00271,ingest_app_core,2026-03-14,2026-03-13,2026-03-14 01:32:00,2026-03-14 01:34:17,SUCCESS,146,146,,scheduler
+R00272,etl_revenue_daily,2026-03-14,2026-03-13,2026-03-14 01:55:00,2026-03-14 01:57:01,SUCCESS,635,635,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00273,dq_check_row_count,2026-03-14,2026-03-13,2026-03-14 02:10:00,2026-03-14 02:11:43,SUCCESS,635,635,row count within ±20% of 7-day average: PASS,scheduler
+R00274,ingest_paygw_settle,2026-03-15,2026-03-14,2026-03-15 01:30:00,2026-03-15 01:31:44,WARN,307,307,"schema drift in paygw_settle_W03_20260314.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00275,ingest_app_core,2026-03-15,2026-03-14,2026-03-15 01:32:00,2026-03-15 01:35:58,SUCCESS,82,82,,scheduler
+R00276,etl_revenue_daily,2026-03-15,2026-03-14,2026-03-15 01:55:00,2026-03-15 01:55:47,SUCCESS,389,389,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00277,dq_check_row_count,2026-03-15,2026-03-14,2026-03-15 02:10:00,2026-03-15 02:11:23,SUCCESS,389,389,row count within ±20% of 7-day average: PASS,scheduler
+R00278,ingest_paygw_settle,2026-03-16,2026-03-15,2026-03-16 01:30:00,2026-03-16 01:33:25,WARN,309,309,"schema drift in paygw_settle_W03_20260315.csv: column amount int64 -> decimal(18,3); auto-cast to decimal(18,3) applied; load continued",scheduler
+R00279,ingest_app_core,2026-03-16,2026-03-15,2026-03-16 01:32:00,2026-03-16 01:36:52,SUCCESS,82,82,,scheduler
+R00280,etl_revenue_daily,2026-03-16,2026-03-15,2026-03-16 01:55:00,2026-03-16 01:56:21,SUCCESS,391,391,"sum(amount) by booking_date, channel, partner_code -> mart.fct_revenue_daily (revenue_vnd BIGINT)",scheduler
+R00281,dq_check_row_count,2026-03-16,2026-03-15,2026-03-16 02:10:00,2026-03-16 02:11:29,SUCCESS,391,391,row count within ±20% of 7-day average: PASS,scheduler

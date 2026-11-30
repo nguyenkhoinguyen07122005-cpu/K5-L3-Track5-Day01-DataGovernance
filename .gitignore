@@ -1,0 +1,7 @@
+data/*.duckdb
+fam_100_ban_ghi.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
